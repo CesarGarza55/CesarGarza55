@@ -1,27 +1,72 @@
-# 💫 About Me:
-Computer Engineer | Tech Lead | Senior Software Engineer | Full-Stack & Mobile Development | Software Architecture & Cloud
+<div align="center">
 
-I'm a Computer Engineer with professional experience building and leading end-to-end software solutions across mobile, web, backend, and cloud infrastructure.
+# Cesar Garza
 
-I specialize in JavaScript/TypeScript, React, React Native, Node.js, SQL databases, and REST APIs, with additional experience in Python, C/C++, authentication systems, Docker, Linux, and AWS.
+**Head of Engineering & Lead Software Engineer**  
+Software Architecture · Full-Stack & Mobile Engineering · Cloud Infrastructure
 
-My work covers the full software lifecycle, including architecture and technical decision-making, application and API development, database design, cloud infrastructure, deployments, security, monitoring, and maintenance.
+Engineering products. Architecting systems. Leading technology.
 
-I have experience developing business-critical platforms involving e-commerce, inventory, orders, payments, and internal operations, with a strong focus on scalability, reliability, usability, and real-world business requirements.
+[LinkedIn](https://linkedin.com/in/cesargzm55) · [CodevBox](https://codevbox.com/products) · [X](https://x.com/codevbox) · [YouTube](https://youtube.com/@CesarGZM) · [Twitch](https://twitch.tv/cesargzm55)
 
-I’m comfortable working with technical documentation in English (CEFR B2) and continuously expanding my expertise across software engineering, architecture, and cloud technologies.
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/cesargzm55) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/cesargzm55) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/codevbox) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@CesarGZM55) 
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Inkscape](https://img.shields.io/badge/Inkscape-e0e0e0?style=for-the-badge&logo=inkscape&logoColor=080A13) ![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=for-the-badge&logo=cmake&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![Esbuild](https://img.shields.io/badge/esbuild-%23FFCF00.svg?style=for-the-badge&logo=esbuild&logoColor=black) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Node-RED](https://img.shields.io/badge/Node--RED-%238F0000.svg?style=for-the-badge&logo=node-red&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Gunicorn](https://img.shields.io/badge/gunicorn-%298729.svg?style=for-the-badge&logo=gunicorn&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF) ![Aseprite](https://img.shields.io/badge/Aseprite-FFFFFF?style=for-the-badge&logo=Aseprite&logoColor=#7D929E) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Itch.io](https://img.shields.io/badge/Itch-%23FF0B34.svg?style=for-the-badge&logo=Itch.io&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=CesarGarza55&theme=onedark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=CesarGarza55&theme=onedark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=CesarGarza55&theme=onedark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=CesarGarza55&icon=1&color=4)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## About me
+
+I'm a software engineer with a product-driven mindset, working at the intersection of software architecture, engineering leadership and hands-on development.
+
+I currently lead the technical direction of a commercial technology platform, overseeing its entire engineering lifecycle — from product planning and architectural decisions to application development, cloud infrastructure, security and continuous delivery.
+
+My interests extend beyond any particular technology or framework. I'm passionate about designing complete systems, solving complex engineering problems and turning ideas into reliable, functional products.
+
+Outside of my professional work, I build and publish independent software under **CodevBox**, exploring new technologies, developing open-source projects and creating tools driven by curiosity and real-world needs.
+
+## Selected open-source work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/CesarGarza55/OpenLauncher"><img src="https://github.com/user-attachments/assets/19971ff9-a8e4-4153-9f7f-a3efc6af4d50" alt="OpenLauncher dashboard" width="100%" /></a>
+      <h3><a href="https://github.com/CesarGarza55/OpenLauncher">OpenLauncher</a></h3>
+      <p><strong>Open-source Minecraft launcher</strong></p>
+      <p>A cross-platform launcher for macOS, Windows and Linux, with Microsoft OAuth, isolated game instances, mod discovery, dependency resolution and automated distribution.</p>
+      <p><code>React</code> <code>Vite</code> <code>GitHub Actions</code></p>
+      <p><strong>4,900+ release asset downloads</strong> · 37 releases</p>
+      <p><a href="https://openlauncher.codevbox.com">Website</a> · <a href="https://github.com/CesarGarza55/OpenLauncher/releases">Releases</a></p>
+    </td>
+  </tr>
+</table>
+
+<sub>Download and release milestones are snapshots from December 2026, not unique user counts.</sub>
+
+## What I work on
+
+| Area | Focus |
+| :--- | :--- |
+| **Mobile & web** | Cross-platform applications, responsive interfaces, product flows and API integration |
+| **Backend & data** | REST APIs, real-time communication, relational data modeling, payments and business workflows |
+| **Cloud & DevOps** | Containerized services, automated delivery, infrastructure, monitoring and security |
+| **Applied AI** | LLM integrations, streaming assistants, on-device inference and visual similarity search |
+| **Technical leadership** | Architecture decisions, technical planning, delivery ownership and engineering standards |
+
+## Core toolkit
+
+**Languages** — JavaScript · TypeScript · Python · SQL  
+**Frontend & mobile** — React · React Native · Expo · Expo Router · Next.js · Vite  
+**Backend** — Node.js · Express · FastAPI · Django · REST · Socket.IO · SSE  
+**Data** — PostgreSQL · MySQL · Supabase  
+**Infrastructure** — AWS · Oracle Cloud · Docker · Linux · Nginx · Cloudflare  
+**Delivery** — Git · GitHub Actions · CI/CD · Vercel  
+**Applied AI** — ONNX Runtime · DINOv2 · LLM tool calling
+
+---
+
+<div align="center">
+
+**Building software is both my profession and my favorite way to explore ideas.**
+
+[Explore my repositories](https://github.com/CesarGarza55?tab=repositories) · [View my GitHub activity](https://github.com/CesarGarza55?tab=overview)
+
+</div>
